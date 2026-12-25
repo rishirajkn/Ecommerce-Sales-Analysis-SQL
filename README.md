@@ -28,3 +28,18 @@ The primary objective of this project is to analyze e-commerce sales data using 
 ### Key Columns
 `order_id`, `order_date`, `customer_id`, `product_name`, `category`, `quantity`, `unit_price`, `discount_pct`, `total_amount`, `payment_method`, `order_status`, `city`, `region`.
 
+## Tools Used
+- PostgreSQL
+- pgAdmin
+
+## SQL Concepts Used
+- Aggregate Functions: `SUM()`, `AVG()`, `COUNT()`, `MAX()`
+- Filtering: `WHERE`, `HAVING`
+- Grouping and Sorting: `GROUP BY`, `ORDER BY`
+- Conditional Logic: `CASE WHEN`
+- Subqueries
+- Common Table Expressions (CTEs)
+- Window Functions: `RANK()`, `OVER()`, `PARTITION BY`
+- Date Functions: `DATE_TRUNC()`
+
+
