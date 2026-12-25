@@ -19,22 +19,12 @@ The primary objective of this project is to analyze e-commerce sales data using 
 - Who are the top 5 customers based on total spending?
 
 ## Dataset Description
-The project uses a simulated e-commerce sales dataset containing 6,000 order records. Each row represents one order.
-- File format: CSV
-- Total records: 6,000
-- Total columns: 13
-- Data source: Simulated data, not actual company records
-Column	                                  Description
-order_id	                                Unique order identifier
-order_date	                              Date the order was placed
-customer_id	                              Unique customer identifier
-product_name	                            Name of the product
-category	                                Product category
-quantity	                                Number of units ordered
-unit_price	                              Price per unit
-discount_pct	                            Discount rate, stored as a decimal
-total_amount	                            Total order value
-payment_method	                          Payment method used
-order_status	                            Current order status
-city	                                    City associated with the order
-region	                                  Region associated with the order
+- **File:** ecommerce_sales_6000.csv
+- **Records:** 6,000
+- **Columns:** 13
+- **Format:** CSV
+- **Source:** Simulated dataset
+
+### Key Columns
+`order_id`, `order_date`, `customer_id`, `product_name`, `category`, `quantity`, `unit_price`, `discount_pct`, `total_amount`, `payment_method`, `order_status`, `city`, `region`.
+
