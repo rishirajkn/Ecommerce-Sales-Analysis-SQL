@@ -42,4 +42,13 @@ The primary objective of this project is to analyze e-commerce sales data using 
 - Window Functions: `RANK()`, `OVER()`, `PARTITION BY`
 - Date Functions: `DATE_TRUNC()`
 
+## Key Business Insights
+1. **Category Performance:** Electronics generated the highest revenue of ₹8,16,33,674.23.
+2. **Regional Performance:** West generated the highest regional revenue of ₹2,97,40,119.45.
+3. **Product Performance:** Laptop generated the highest product revenue of ₹4,84,53,413.86.
+4. **Best-Selling Product:** T-Shirt recorded the highest sales volume with 809 units.
+5. **Monthly Sales Trend:** March 2024 recorded the highest monthly revenue of ₹42,79,093.00.
+6. **Order Value Analysis:** 68.6% of orders were classified as High Value.
+7. **Customer Analysis:** CUST00959 was the highest-spending customer, with ₹5,40,434.48 in delivered-order revenue.
+
 
