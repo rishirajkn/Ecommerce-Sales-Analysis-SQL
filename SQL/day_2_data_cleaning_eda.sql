@@ -14,7 +14,7 @@ CREATE TABLE ecommerce_sales(
 			City VARCHAR(50),
 			Region VARCHAR(30)
 );
-SELECT * FROM ecommerce_sales
+SELECT * FROM ecommerce_sales;
 
 -- Step 4 : Import CSV into Postgre SQL 
 -- Step 5 : Verify Imported Data
@@ -68,7 +68,7 @@ SELECT * FROM ecommerce_sales
 -- - quantity > 0 → Valid quantity.
 -- Check Invalid Quantities
 			SELECT * FROM ecommerce_sales
-			WHERE quantity >=0;
+			WHERE quantity <=0;
 -- Investigate the negative quantity
 			SELECT * FROM ecommerce_sales
 			WHERE quantity <0;
@@ -89,12 +89,12 @@ SELECT * FROM ecommerce_sales
 			ORDER BY total_orders DESC;
 -- 2. Data Exploration
 -- Step 1: Explore Product Categories (identify how many orders belong to each product category).
-			SELECT DISTINCT category, COUNT (*) AS total_orders
+			SELECT category, COUNT (*) AS total_orders
 			FROM ecommerce_sales
 			GROUP BY Category
 			ORDER BY Total_orders DESC;
 -- Explore Regional Distribution (identify how many orders come from each region.)
-			SELECT DISTINCT region, COUNT (*) AS total_orders
+			SELECT region, COUNT (*) AS total_orders
 			FROM ecommerce_sales
 			GROUP BY region
 			ORDER BY Total_orders DESC;
@@ -117,18 +117,18 @@ SELECT * FROM ecommerce_sales;
 			WHERE Order_status ='Delivered';
 -- Task 4: Category-wise Revenue Analysis
 -- Business Question: How much revenue did each product category generate from delivered orders?
-			SELECT Category,SUM(total_amount) AS total_revenue_generates
+			SELECT Category,SUM(total_amount) AS total_revenue
 			FROM ecommerce_sales
 			WHERE Order_status = 'Delivered'
 			GROUP BY Category
-			ORDER BY total_revenue_generates DESC;
+			ORDER BY total_revenue DESC;
 -- Task 5: Region-wise Revenue Analysis
 -- Business Question: Which region generates the highest revenue?
-			SELECT region, SUM(total_amount) AS total_revenue_generates
+			SELECT region, SUM(total_amount) AS total_revenue
 			FROM ecommerce_sales
 			WHERE Order_status = 'Delivered'
 			GROUP BY region
-			ORDER BY total_revenue_generates DESC;
+			ORDER BY total_revenue DESC;
 -- Task 6: Top 5 Best-Selling Products
 -- Business Question: Which 5 products have the highest total quantity sold?
 			SELECT product_name, SUM(quantity) AS total_quantity
@@ -139,11 +139,12 @@ SELECT * FROM ecommerce_sales;
 			LIMIT 5;
 -- Task 7: Monthly Sales Trend
 -- Business Question: How much revenue did the company generate each month from delivered orders?
-			SELECT DATE_TRUNC('Month',order_date) AS Sales_month,
+			SELECT 
+				   DATE_TRUNC('Month',order_date) AS Sales_month,
 				   SUM(total_amount) AS Total_revenue
 			FROM ecommerce_sales
 			WHERE Order_status = 'Delivered'
-			GROUP BY DATE_TRUNC('Month',order_date)
+			GROUP BY Sales_month 
 			ORDER BY sales_month ASC;
 			
 			
