@@ -89,11 +89,3 @@ SELECT * FROM ecommerce_sales;
 			LIMIT 5;
 			
 			
-			
-			
-		
-			
-			
-			
-			
-			
