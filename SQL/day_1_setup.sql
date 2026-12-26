@@ -1,3 +1,4 @@
+-- Day 1
 --Step 3 
 CREATE TABLE ecommerce_sales(
 			Order_id VARCHAR(20),
