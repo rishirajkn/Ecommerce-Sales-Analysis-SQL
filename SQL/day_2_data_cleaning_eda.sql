@@ -50,7 +50,7 @@
 			SELECT DISTINCT Order_status
 			FROM ecommerce_sales;
 -- how many orders belong to each status.
-			SELECT DISTINCT Order_status, COUNT(*) AS total_orders
+			SELECT Order_status, COUNT(*) AS total_orders
 			FROM ecommerce_sales
 			GROUP BY Order_status
 			ORDER BY total_orders DESC;
