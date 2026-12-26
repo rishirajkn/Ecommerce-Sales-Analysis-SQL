@@ -14,7 +14,7 @@ CREATE TABLE ecommerce_sales(
 			City VARCHAR(50),
 			Region VARCHAR(30)
 );
-SELECT * FROM ecommerce_sales
+SELECT * FROM ecommerce_sales;
 
 -- Step 4 : Import CSV into Postgre SQL 
 -- Step 5 : Verify Imported Data
@@ -68,7 +68,7 @@ SELECT * FROM ecommerce_sales
 -- - quantity > 0 → Valid quantity.
 -- Check Invalid Quantities
 			SELECT * FROM ecommerce_sales
-			WHERE quantity >=0;
+			WHERE quantity <=0;
 -- Investigate the negative quantity
 			SELECT * FROM ecommerce_sales
 			WHERE quantity <0;
@@ -83,18 +83,18 @@ SELECT * FROM ecommerce_sales
 			SELECT DISTINCT Order_status
 			FROM ecommerce_sales;
 -- how many orders belong to each status.
-			SELECT DISTINCT Order_status, COUNT(*) AS total_orders
+			SELECT Order_status, COUNT(*) AS total_orders
 			FROM ecommerce_sales
 			GROUP BY Order_status
 			ORDER BY total_orders DESC;
 -- 2. Data Exploration
 -- Step 1: Explore Product Categories (identify how many orders belong to each product category).
-			SELECT DISTINCT category, COUNT (*) AS total_orders
+			SELECT category, COUNT (*) AS total_orders
 			FROM ecommerce_sales
 			GROUP BY Category
 			ORDER BY Total_orders DESC;
 -- Explore Regional Distribution (identify how many orders come from each region.)
-			SELECT DISTINCT region, COUNT (*) AS total_orders
+			SELECT region, COUNT (*) AS total_orders
 			FROM ecommerce_sales
 			GROUP BY region
 			ORDER BY Total_orders DESC;
